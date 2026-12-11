@@ -42,24 +42,3 @@
 </p>
 
 ---
-
-### 📊 **GitHub Stats & Metrics**
-
-<p align="center">
-  <!-- Statistik Utama GitHub -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Epip11&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="Epip11's GitHub Stats" width="48%" />
-  
-  <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Epip11&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=Epip11&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="60%" />
-</p>
-
-
-
-<p align="center">
-  ✨ <i>"Turning complex problems into elegant, scalable mobile solutions."</i> ✨
-</p>
